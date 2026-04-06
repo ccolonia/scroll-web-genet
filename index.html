@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GENET S.A. — Distribución Farmacéutica</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- LOADER                                  -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="loader" class="loader">
+    <div class="loader__inner">
+      <img src="logo.jpg" alt="GENET" class="loader__logo" />
+      <div class="loader__bar">
+        <div class="loader__fill" id="loader-fill"></div>
+      </div>
+      <p class="loader__text" id="loader-text">0 %</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- HEADER FIJO                             -->
+  <!-- ═══════════════════════════════════════ -->
+  <header id="site-header" class="site-header">
+    <div class="header__inner">
+      <img src="logo.jpg" alt="GENET S.A." class="header__logo" />
+      <nav class="header__nav">
+        <a href="#about" class="header__link">Nosotros</a>
+        <a href="#productos" class="header__link">Productos</a>
+        <a href="#diagnostico" class="header__link">Diagnóstico</a>
+        <a href="#cta" class="header__link">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- HERO (100vh independiente)              -->
+  <!-- ═══════════════════════════════════════ -->
+  <section id="hero" class="hero">
+    <div class="hero__content">
+      <span class="hero__tag">Distribución Farmacéutica</span>
+      <h1 class="hero__title">
+        <span class="hero__line hero__line--1">Salud que</span>
+        <span class="hero__line hero__line--2">llega a</span>
+        <span class="hero__line hero__line--3">todo el país</span>
+      </h1>
+      <p class="hero__subtitle">GENET S.A. — Líderes en distribución mayorista de medicamentos, vacunas e insumos de diagnóstico en Argentina.</p>
+      <div class="hero__scroll-hint">
+        <span>Desplazá para explorar</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- SCROLL CONTAINER (800vh)                -->
+  <!-- ═══════════════════════════════════════ -->
+  <div id="scroll-container">
+
+    <!-- Canvas sticky (fondo) -->
+    <div class="canvas-wrap" id="canvas-wrap">
+      <canvas id="video-canvas"></canvas>
+      <!-- Overlay oscuro para estadísticas -->
+      <div class="dark-overlay" id="dark-overlay"></div>
+    </div>
+
+    <!-- SECCIÓN 1 — Nosotros (fade-up, align-left) -->
+    <section class="content-section align-left" data-enter="0.05" data-leave="0.18" data-animation="fade-up" id="about">
+      <div class="section__inner">
+        <span class="section__tag">Sobre GENET</span>
+        <h2 class="section__title">Distribución<br/>farmacéutica<br/>de confianza</h2>
+        <p class="section__text">GENET S.A. es una firma argentina con sede en la Ciudad Autónoma de Buenos Aires, dedicada a la venta al por mayor de productos farmacéuticos, medicamentos y kits de diagnóstico. Operamos con los más altos estándares de calidad para garantizar el acceso a la salud en todo el territorio nacional.</p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2 — Productos (slide-right, align-right) -->
+    <section class="content-section align-right" data-enter="0.20" data-leave="0.34" data-animation="slide-right" id="productos">
+      <div class="section__inner">
+        <span class="section__tag">Productos</span>
+        <h2 class="section__title">Medicamentos<br/>& Vacunas</h2>
+        <p class="section__text">Distribuimos un amplio catálogo de medicamentos y vacunas de laboratorios nacionales e internacionales. Nuestra logística garantiza cadena de frío y entrega oportuna a farmacias, hospitales y centros de salud de todo el país.</p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3 — Diagnóstico (scale-up, align-left) -->
+    <section class="content-section align-left" data-enter="0.36" data-leave="0.48" data-animation="scale-up" id="diagnostico">
+      <div class="section__inner">
+        <span class="section__tag">Diagnóstico</span>
+        <h2 class="section__title">Kits de<br/>Diagnóstico</h2>
+        <p class="section__text">Suministramos tests de embarazo, hemoglucotest y kits de diagnóstico especializados. Trabajamos con las marcas líderes del mercado para que profesionales de la salud cuenten con herramientas confiables y precisas al instante.</p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4 — Overlay oscuro + Estadísticas (centered) -->
+    <section class="content-section stats-section" data-enter="0.50" data-leave="0.64" data-animation="stagger-up" id="stats">
+      <div class="section__inner section__inner--center">
+        <span class="section__tag section__tag--light">Nuestros Números</span>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-number" data-target="25" data-suffix="+">0</span>
+            <span class="stat-label">Años de experiencia</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="5000" data-suffix="+">0</span>
+            <span class="stat-label">Productos distribuidos</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="2000" data-suffix="+">0</span>
+            <span class="stat-label">Clientes atendidos</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="24" data-suffix="">0</span>
+            <span class="stat-label">Provincias alcanzadas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5 — Compromiso (clip-reveal, align-right) -->
+    <section class="content-section align-right" data-enter="0.66" data-leave="0.80" data-animation="clip-reveal" id="compromiso">
+      <div class="section__inner">
+        <span class="section__tag">Compromiso</span>
+        <h2 class="section__title">Presencia<br/>nacional</h2>
+        <p class="section__text">Con sede en CABA y operaciones que abarcan las 24 provincias argentinas, GENET S.A. se posiciona como un eslabón clave en la cadena de suministro de salud. Nuestro compromiso es llegar a cada rincón del país con los insumos que la gente necesita.</p>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 6 — Innovación (rotate-in, align-left) -->
+    <section class="content-section align-left" data-enter="0.82" data-leave="0.94" data-animation="rotate-in" id="innovacion">
+      <div class="section__inner">
+        <span class="section__tag">Innovación</span>
+        <h2 class="section__title">Tecnología<br/>al servicio<br/>de la salud</h2>
+        <p class="section__text">Incorporamos soluciones tecnológicas en nuestra cadena logística para optimizar tiempos de entrega, rastrear envíos en tiempo real y garantizar la trazabilidad de cada producto. Innovamos para que la salud nunca espere.</p>
+      </div>
+    </section>
+
+  </div>
+  <!-- fin scroll-container -->
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- MARQUEE — Texto horizontal gigante      -->
+  <!-- ═══════════════════════════════════════ -->
+  <div class="marquee-wrap" id="marquee">
+    <div class="marquee-track">
+      <span class="marquee-text">GENET S.A. — Distribución Mayorista — Medicamentos — Vacunas — Diagnóstico — Salud Argentina — GENET S.A. — Distribución Mayorista — Medicamentos — Vacunas — Diagnóstico — Salud Argentina — </span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- CTA FINAL (persistente)                 -->
+  <!-- ═══════════════════════════════════════ -->
+  <section class="cta-section" id="cta" data-persist="true">
+    <div class="cta__inner">
+      <span class="cta__tag">Contacto</span>
+      <h2 class="cta__title">Hablemos de salud</h2>
+      <p class="cta__text">Somos tu socio estratégico en distribución farmacéutica. Contactanos para descubrir cómo podemos potenciar tu negocio.</p>
+      <a href="mailto:info@genet.com.ar" class="cta__button">Contactanos</a>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ -->
+  <!-- SCRIPTS CDN                             -->
+  <!-- ═══════════════════════════════════════ -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
